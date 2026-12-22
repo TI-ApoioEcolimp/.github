@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">TI ApoioEcolimp</title>
+  <desc id="desc">Cabeçalho tecnológico em azul-marinho com conexões digitais em azul-claro, laranja e verde.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00263E"/>
+      <stop offset="1" stop-color="#073B57"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#54C8E8" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <path d="M690 214h104l42-42h92l44 44h108" fill="none" stroke="#54C8E8" stroke-opacity=".68" stroke-width="3"/>
+  <path d="M770 92h70l36 36h82l38-38h100" fill="none" stroke="#54C8E8" stroke-opacity=".42" stroke-width="2"/>
+  <path d="M900 248h68l34-34h76" fill="none" stroke="#54C8E8" stroke-opacity=".36" stroke-width="2"/>
+  <circle cx="690" cy="214" r="6" fill="#FF9E18"/>
+  <circle cx="836" cy="172" r="6" fill="#B8BE14"/>
+  <circle cx="972" cy="216" r="6" fill="#54C8E8"/>
+  <circle cx="770" cy="92" r="5" fill="#54C8E8"/>
+  <circle cx="996" cy="90" r="5" fill="#FF9E18"/>
+  <circle cx="900" cy="248" r="5" fill="#8D00DA"/>
+  <g fill="#54C8E8" fill-opacity=".13">
+    <circle cx="1100" cy="74" r="42"/>
+    <circle cx="1060" cy="257" r="22"/>
+    <circle cx="744" cy="250" r="15"/>
+  </g>
+  <rect x="64" y="57" width="7" height="186" rx="3.5" fill="#FF9E18"/>
+  <text x="100" y="139" fill="#FFFFFF" font-family="'Titillium Web', Calibri, Arial, sans-serif" font-size="51" font-weight="700" letter-spacing="1">TI ApoioEcolimp</text>
+  <text x="103" y="185" fill="#BFEFFF" font-family="'Titillium Web', Calibri, Arial, sans-serif" font-size="23" letter-spacing=".4">Tecnologia que conecta pessoas, serviços e informação</text>
+</svg>
