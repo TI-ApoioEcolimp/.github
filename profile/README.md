@@ -1,37 +1,59 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/TI-ApoioEcolimp/.github/main/profile/banner.svg" alt="TI ApoioEcolimp — Tecnologia que conecta pessoas, serviços e informação" width="100%">
-</div>
 
-<div align="center">
+  <p><strong>Tecnologia que apoia pessoas, serviços e operações.</strong></p>
 
-### Bem-vindo ao espaço de tecnologia da ApoioEcolimp
+  <p>Desenvolvemos e mantemos soluções digitais para simplificar rotinas, conectar informações e apoiar a gestão.</p>
 
-Somos o time de TI que desenvolve e mantém soluções digitais para apoiar as pessoas e as operações da empresa.
+  <p>
+    <img src="https://img.shields.io/badge/Sistemas-00263E?style=for-the-badge&logo=github&logoColor=white" alt="Sistemas">
+    <img src="https://img.shields.io/badge/Automa%C3%A7%C3%B5es-073B57?style=for-the-badge&logo=githubactions&logoColor=white" alt="Automações">
+    <img src="https://img.shields.io/badge/Integra%C3%A7%C3%B5es-54C8E8?style=for-the-badge&logo=git&logoColor=00263E" alt="Integrações">
+    <img src="https://img.shields.io/badge/Dados%20e%20indicadores-FF9E18?style=for-the-badge&logo=googleanalytics&logoColor=00263E" alt="Dados e indicadores">
+  </p>
 
-**[Explore os repositórios da equipe](https://github.com/TI-ApoioEcolimp?tab=repositories)**
-
+  <p>
+    <a href="https://github.com/TI-ApoioEcolimp?tab=repositories">
+      <img src="https://img.shields.io/badge/Explorar%20reposit%C3%B3rios-FF9E18?style=for-the-badge&logo=github&logoColor=00263E" alt="Explorar repositórios">
+    </a>
+  </p>
 </div>
 
 ---
 
-## O que fazemos
+## ✨ Como apoiamos o negócio
 
-Trabalhamos com sistemas, automações, integrações e ferramentas digitais. Nosso objetivo é ajudar a simplificar rotinas, apoiar a gestão por indicadores e conectar melhor as informações usadas no dia a dia.
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>💻 Sistemas</h3>
+      <p>Soluções digitais que apoiam as rotinas e operações da empresa.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>⚙️ Automações</h3>
+      <p>Ferramentas que ajudam a simplificar tarefas e processos do dia a dia.</p>
+    </td>
+    <td width="33%" align="center">
+      <h3>🔗 Integrações e dados</h3>
+      <p>Informações conectadas para apoiar a gestão e os indicadores.</p>
+    </td>
+  </tr>
+</table>
 
-## Projetos da equipe
+## 📂 Projetos da equipe
 
-Os projetos ficam em repositórios próprios, com orientações e informações de uso em cada um. A lista pode incluir projetos privados, então o que aparece depende do acesso da sua conta.
+Cada projeto tem seu próprio repositório, com orientações e informações de uso. Alguns repositórios podem ser privados; o que aparece depende do acesso da sua conta.
 
-📂 **[Ver repositórios](https://github.com/TI-ApoioEcolimp?tab=repositories)**
+**[Ver repositórios da TI ApoioEcolimp →](https://github.com/TI-ApoioEcolimp?tab=repositories)**
 
-## Como colaborar
+## 🤝 Como colaborar
 
 - Consulte a documentação do projeto antes de propor uma alteração.
 - Explique com clareza o que precisa mudar e por quê.
 - Combine a revisão com a equipe responsável pelo projeto.
-- Mantenha as orientações atualizadas quando uma mudança afetar o uso da solução.
+- Atualize as orientações quando uma mudança afetar o uso da solução.
 
-## Segurança da informação
+## 🔐 Segurança da informação
 
 Proteja os dados da ApoioEcolimp, dos clientes e das pessoas. Não publique senhas, chaves de acesso, dados pessoais ou informações internas no código, no histórico do projeto ou em chamados. Se encontrar uma falha ou exposição de informação, avise a equipe de TI pelos canais internos.
 
