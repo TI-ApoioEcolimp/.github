@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="TI ApoioEcolimp — Tecnologia que conecta pessoas, serviços e informação" width="100%">
+  <img src="https://raw.githubusercontent.com/TI-ApoioEcolimp/.github/main/profile/banner.svg" alt="TI ApoioEcolimp — Tecnologia que conecta pessoas, serviços e informação" width="100%">
 </div>
 
 <div align="center">
@@ -8,7 +8,7 @@
 
 Somos o time de TI que desenvolve e mantém soluções digitais para apoiar as pessoas e as operações da empresa.
 
-**[Explore os repositórios da equipe](https://github.com/orgs/TI-ApoioEcolimp/repositories)**
+**[Explore os repositórios da equipe](https://github.com/TI-ApoioEcolimp?tab=repositories)**
 
 </div>
 
@@ -22,7 +22,7 @@ Trabalhamos com sistemas, automações, integrações e ferramentas digitais. No
 
 Os projetos ficam em repositórios próprios, com orientações e informações de uso em cada um. A lista pode incluir projetos privados, então o que aparece depende do acesso da sua conta.
 
-📂 **[Ver repositórios](https://github.com/orgs/TI-ApoioEcolimp/repositories)**
+📂 **[Ver repositórios](https://github.com/TI-ApoioEcolimp?tab=repositories)**
 
 ## Como colaborar
 
