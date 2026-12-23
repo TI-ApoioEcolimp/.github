@@ -40,6 +40,12 @@
   </tr>
 </table>
 
+## 🚀 Atividade no GitHub
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/TI-ApoioEcolimp/.github/main/profile/gh-space-shooter.webp" alt="Jogo espacial animado com o gráfico de contribuições da TI ApoioEcolimp" width="100%">
+</div>
+
 ## 📂 Projetos da equipe
 
 Cada projeto tem seu próprio repositório, com orientações e informações de uso. Alguns repositórios podem ser privados; o que aparece depende do acesso da sua conta.
